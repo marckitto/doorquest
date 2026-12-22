@@ -1,6 +1,6 @@
 // Door Quest — funciona offline depois da primeira abertura.
 // Para forçar todos a baixarem uma versão nova, mude o número abaixo.
-const VERSION = 'doorquest-v14';
+const VERSION = 'doorquest-v17';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'vendor/three.min.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
 
